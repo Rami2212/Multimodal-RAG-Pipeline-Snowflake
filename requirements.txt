@@ -1,0 +1,7 @@
+snowflake-snowpark-python
+snowflake-core
+snowflake-connector-python
+python-dotenv
+black
+ruff
+pytest
